@@ -1,4 +1,4 @@
-CC=g++
+CC=g++-15
 
 CPPFLAGS= -O3  -fopenmp 
 LDFLAGS= 

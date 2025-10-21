@@ -1,0 +1,14 @@
+# Build artifacts
+*.o
+*.exe
+
+# macOS files
+.DS_Store
+*.DS_STORE
+
+# Editor folders
+.vscode/
+.idea/
+
+# Other
+*.log
